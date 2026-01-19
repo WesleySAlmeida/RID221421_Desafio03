@@ -1,0 +1,185 @@
+/* =========================
+   RESET + BASE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Manrope', 'Montserrat', 'Rubik', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #f4f6fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================
+   LAYOUT PRINCIPAL
+========================= */
+
+main {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   FORMULÁRIO
+========================= */
+
+#create-todo-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.input-description {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-description:focus {
+    border-color: #3b5bfd;
+}
+
+.add-task-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    border: none;
+    background: #3b5bfd;
+    color: #ffffff;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.add-task-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================
+   LISTA DE TAREFAS
+========================= */
+
+.todo-list-section {
+    margin-bottom: 20px;
+}
+
+#todo-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+}
+
+.task-item span {
+    font-size: 14px;
+    color: #111827;
+}
+
+/* =========================
+   ESTADO CONCLUÍDO
+========================= */
+
+.completed-text {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.check-icon {
+    color: #22c55e;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* =========================
+   BOTÃO CONCLUIR
+========================= */
+
+.conclude-btn {
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: none;
+    background: #3b5bfd;
+    color: #ffffff;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.conclude-btn:hover {
+    background: #2f49d1;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+#todo-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#tasks-progress {
+    font-size: 13px;
+    color: #6b7280;
+    text-align: center;
+}
+
+.remove-done-tasks-btn {
+    border: none;
+    background: transparent;
+    color: #ef4444;
+    font-size: 13px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.remove-done-tasks-btn:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 480px) {
+    main {
+        margin: 0 16px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
